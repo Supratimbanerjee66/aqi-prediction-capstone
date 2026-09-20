@@ -1,0 +1,11 @@
+Test,Statistic,p-value,Effect,Kruskal-Wallis p
+ANOVA: AQI across cities,F = 0.33,0.854817464274423,eta^2 = 0.00007,0.8529651799672786
+ANOVA: AQI across years,F = 1.11,0.34936376226155763,eta^2 = 0.00055,0.34953474281521046
+ANOVA: AQI across months,F = 0.73,0.7084715676897374,eta^2 = 0.00044,0.7091147737622632
+ANOVA: AQI across seasons,F = 1.37,0.24979750418705174,eta^2 = 0.00023,0.25091761966328335
+ANOVA: AQI across supplied AQI buckets,F = 4.33,0.0006087149357920405,eta^2 = 0.00119,0.0006217612517700088
+Chi-square: AQI bucket vs city,chi2 = 14.6 (df=20),0.7982683120914795,Cramer's V = 0.014,
+Chi-square: AQI bucket vs band implied by AQI,chi2 = 41.9 (df=25),0.018440112014996783,Cramer's V = 0.021,
+Welch t-test: AQI weekday vs weekend,t = 0.16,0.8736136494737441,diff = 0.38,0.8735821089095266
+"Welch t-test: AQI, rows with PM2.5 > PM10 vs others",t = 0.67,0.5033722721096383,diff = 1.45,
+Pearson: AQI vs previous-day AQI,r = -0.003,0.6660171185850292,-,

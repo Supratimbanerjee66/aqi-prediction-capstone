@@ -1,0 +1,1183 @@
+{
+  "raw_rows": 18265,
+  "raw_cols": 16,
+  "n_cities": 5,
+  "cities": [
+    "Bangalore",
+    "Chennai",
+    "Delhi",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "records_per_city": 3653,
+  "t_start": "2015-01-01",
+  "t_end": "2024-12-31",
+  "missing_cells": 0,
+  "dup_rows": 0,
+  "dup_keys": 0,
+  "invalid": {
+    "Negative pollutant concentration": 0,
+    "AQI outside 0-500": 0,
+    "Unknown AQI bucket label": 0
+  },
+  "day_steps": [
+    1
+  ],
+  "exact_zero": {
+    "PM2.5": 1,
+    "PM10": 2,
+    "NO": 5,
+    "NO2": 7,
+    "NOx": 1,
+    "NH3": 13,
+    "CO": 11,
+    "SO2": 10,
+    "O3": 6,
+    "Benzene": 6,
+    "Toluene": 2,
+    "Xylene": 10,
+    "AQI": 1
+  },
+  "consistency": {
+    "PM2.5 greater than PM10": 0.42304954831645225,
+    "NOx smaller than NO2": 0.29542841500136874,
+    "AQI_Bucket differs from CPCB band of AQI": 0.8382699151382426
+  },
+  "outlier_total": 0,
+  "outliers": {
+    "PM2.5": {
+      "n": 0,
+      "lo": -250.05,
+      "hi": 751.95
+    },
+    "PM10": {
+      "n": 0,
+      "lo": -299.75,
+      "hi": 899.8499999999999
+    },
+    "NO": {
+      "n": 0,
+      "lo": -100.00000000000003,
+      "hi": 301.6
+    },
+    "NO2": {
+      "n": 0,
+      "lo": -75.55,
+      "hi": 226.45
+    },
+    "NOx": {
+      "n": 0,
+      "lo": -125.60000000000002,
+      "hi": 377.6
+    },
+    "NH3": {
+      "n": 0,
+      "lo": -24.9,
+      "hi": 75.1
+    },
+    "CO": {
+      "n": 0,
+      "lo": -5.039999999999999,
+      "hi": 15.04
+    },
+    "SO2": {
+      "n": 0,
+      "lo": -51.65,
+      "hi": 151.14999999999998
+    },
+    "O3": {
+      "n": 0,
+      "lo": -99.10000000000002,
+      "hi": 300.1
+    },
+    "Benzene": {
+      "n": 0,
+      "lo": -9.964999999999998,
+      "hi": 30.154999999999998
+    },
+    "Toluene": {
+      "n": 0,
+      "lo": -14.649999999999999,
+      "hi": 44.79
+    },
+    "Xylene": {
+      "n": 0,
+      "lo": -5.020000000000001,
+      "hi": 15.060000000000002
+    },
+    "AQI": {
+      "n": 0,
+      "lo": -251.09999999999994,
+      "hi": 752.8999999999999
+    }
+  },
+  "acf": {
+    "aqi": [
+      -0.003337410772046659,
+      0.008369698580848312,
+      -0.005428399647218016,
+      -0.0032948795054097875,
+      -0.0004590801041322312,
+      0.0026200241271881267,
+      -0.0011300946724811852,
+      -0.00688086000503863,
+      0.010825004667121453,
+      -0.0014362212548734276,
+      0.00456476152831028,
+      0.004769937972691276,
+      0.011929243647423548,
+      -0.010613777191481018,
+      0.006498818349417954,
+      0.008349487921713656,
+      -0.00747300082234274,
+      0.006702869454054794,
+      0.0034222454555742935,
+      0.001736370203833339,
+      0.007501558555553511,
+      0.00015584241742137573,
+      -0.0011850967919558157,
+      -0.003232833062145596,
+      -0.004264331103936906,
+      -0.0008170971266054283,
+      0.0047609994472313805,
+      -0.0033583402108405104,
+      0.004601018082822278,
+      0.004776143114648769
+    ],
+    "pm25": [
+      0.0058360179207994295,
+      -0.016101321956790583,
+      -0.0017479545272136535,
+      0.0007317767519868917,
+      -0.004847941647337401,
+      0.01045219087990563,
+      0.003956960613324256,
+      0.003004093169915281,
+      -0.002792292097214914,
+      0.001660652945046128,
+      -0.015638168527916923,
+      -0.0009618341492709144,
+      -0.0020638146767988025,
+      0.003143033838362029,
+      -0.0017034762965265544,
+      0.004147875343304976,
+      -0.006817208916154888,
+      0.008181786353133486,
+      0.000634945066899367,
+      -0.00041836143288334176,
+      -0.0009503623134452032,
+      -0.0006042885657944235,
+      -0.0013536552815623226,
+      -0.006086049289864716,
+      0.007095679877967713,
+      0.009053143096776895,
+      0.0033801084256486584,
+      0.0020151880477754965,
+      0.0218826148873342,
+      0.0011925586734015403
+    ],
+    "bound": 0.032428826655431356,
+    "max_abs_aqi": 0.011929243647423548,
+    "max_abs_pm25": 0.0218826148873342,
+    "lag1_aqi": -0.003337410772046659
+  },
+  "n_train": 14612,
+  "n_test": 3653,
+  "n_features_raw": 22,
+  "n_num_feats": 20,
+  "n_features_encoded": 29,
+  "bucket_counts": {
+    "Good": 3094,
+    "Satisfactory": 3098,
+    "Moderate": 2947,
+    "Poor": 3016,
+    "Very Poor": 2989,
+    "Severe": 3121
+  },
+  "aqi_train_mean": 250.90793868053655,
+  "aqi_test_mean": 251.9251574048727,
+  "aqi_ref_corr": 0.0035200802221976306,
+  "aqi_ref_mean": 415.44642631379236,
+  "aqi_ref_diff_gt50": 0.8405693950177936,
+  "ref_dominant": {
+    "PM2.5": 0.6508075554338899,
+    "PM10": 0.2962496578154941,
+    "O3": 0.024199288256227757,
+    "CO": 0.022009307418560088,
+    "NO2": 0.006186695866411169,
+    "SO2": 0.0005474952094169176
+  },
+  "ref_bucket_counts": {
+    "Severe": 11828,
+    "Very Poor": 3963,
+    "Poor": 1383,
+    "Moderate": 1076,
+    "Satisfactory": 15,
+    "Good": 0
+  },
+  "city_stats": {
+    "Bangalore": {
+      "mean": 249.76739666027925,
+      "ci95": 4.680647386057767
+    },
+    "Chennai": {
+      "mean": 250.33876266082672,
+      "ci95": 4.698828567077775
+    },
+    "Kolkata": {
+      "mean": 250.6353955652888,
+      "ci95": 4.67900944654207
+    },
+    "Delhi": {
+      "mean": 251.49630440733642,
+      "ci95": 4.658917053061598
+    },
+    "Mumbai": {
+      "mean": 253.3190528332877,
+      "ci95": 4.714368105237605
+    }
+  },
+  "max_abs_corr_all": 0.024813490958878078,
+  "max_abs_corr_features": 0.024813490958878078,
+  "corr_with_aqi": {
+    "PM2.5": 0.0006545111748100278,
+    "PM10": 0.0012451868764396736,
+    "NO": 0.0019233632312625716,
+    "NO2": 0.011124144004521932,
+    "NOx": -0.0026624568702399458,
+    "NH3": 0.008078954733479186,
+    "CO": 0.006046413764448962,
+    "SO2": 0.0029494293503899978,
+    "O3": 0.0005906404730133874,
+    "Benzene": -0.0012510826295274327,
+    "Toluene": 0.009427741656431076,
+    "Xylene": 0.010411550975294781
+  },
+  "city_year_range": [
+    236.98986301369862,
+    265.92739726027395
+  ],
+  "desc": {
+    "PM2.5": {
+      "Mean": 250.59769504516836,
+      "Median": 251.0,
+      "Std": 144.46029244216174,
+      "Min": 0.0,
+      "Max": 499.9,
+      "IQR": 250.5,
+      "Skewness": -0.004606655213777875,
+      "Kurtosis": -1.2077341365574996
+    },
+    "PM10": {
+      "Mean": 299.4424911032028,
+      "Median": 300.3,
+      "Std": 173.4799056170624,
+      "Min": 0.0,
+      "Max": 600.0,
+      "IQR": 299.9,
+      "Skewness": 0.005121414491424507,
+      "Kurtosis": -1.1985496395293183
+    },
+    "NO": {
+      "Mean": 100.4810347659458,
+      "Median": 100.2,
+      "Std": 57.774795013145095,
+      "Min": 0.0,
+      "Max": 200.0,
+      "IQR": 100.4,
+      "Skewness": -0.005322193280305969,
+      "Kurtosis": -1.2031151601862653
+    },
+    "NO2": {
+      "Mean": 75.41591568573774,
+      "Median": 76.0,
+      "Std": 43.460066444329065,
+      "Min": 0.0,
+      "Max": 150.0,
+      "IQR": 75.5,
+      "Skewness": -0.015306855583930077,
+      "Kurtosis": -1.2131467507202716
+    },
+    "NOx": {
+      "Mean": 125.96407883931015,
+      "Median": 126.2,
+      "Std": 72.40389283047207,
+      "Min": 0.0,
+      "Max": 250.0,
+      "IQR": 125.80000000000001,
+      "Skewness": -0.011770872877935523,
+      "Kurtosis": -1.2135652861970403
+    },
+    "NH3": {
+      "Mean": 25.06504243087873,
+      "Median": 25.3,
+      "Std": 14.452018899942022,
+      "Min": 0.0,
+      "Max": 50.0,
+      "IQR": 25.0,
+      "Skewness": -0.0063304794296898965,
+      "Kurtosis": -1.2002476616775404
+    },
+    "CO": {
+      "Mean": 5.00245113605256,
+      "Median": 5.0,
+      "Std": 2.889438818994471,
+      "Min": 0.0,
+      "Max": 10.0,
+      "IQR": 5.02,
+      "Skewness": 0.003967581196390191,
+      "Kurtosis": -1.2084711137135407
+    },
+    "SO2": {
+      "Mean": 49.83583903640844,
+      "Median": 49.9,
+      "Std": 28.98873865637826,
+      "Min": 0.0,
+      "Max": 100.0,
+      "IQR": 50.699999999999996,
+      "Skewness": 0.005415076343623493,
+      "Kurtosis": -1.2112187340977993
+    },
+    "O3": {
+      "Mean": 100.40673966602793,
+      "Median": 100.7,
+      "Std": 57.59143586996542,
+      "Min": 0.0,
+      "Max": 200.0,
+      "IQR": 99.80000000000001,
+      "Skewness": -0.0019071295166598675,
+      "Kurtosis": -1.198526937390997
+    },
+    "Benzene": {
+      "Mean": 10.070032849712566,
+      "Median": 10.08,
+      "Std": 5.785281880962866,
+      "Min": 0.0,
+      "Max": 20.0,
+      "IQR": 10.03,
+      "Skewness": -0.014914790669971124,
+      "Kurtosis": -1.2009264174941296
+    },
+    "Toluene": {
+      "Mean": 15.063364905557076,
+      "Median": 15.13,
+      "Std": 8.619433443963976,
+      "Min": 0.0,
+      "Max": 30.0,
+      "IQR": 14.86,
+      "Skewness": -0.008408946834263974,
+      "Kurtosis": -1.1849567738540308
+    },
+    "Xylene": {
+      "Mean": 4.996340542020257,
+      "Median": 4.96,
+      "Std": 2.8991517367872612,
+      "Min": 0.0,
+      "Max": 10.0,
+      "IQR": 5.0200000000000005,
+      "Skewness": 0.007474038682108241,
+      "Kurtosis": -1.208988304098047
+    },
+    "AQI": {
+      "Mean": 251.1113824254038,
+      "Median": 251.2,
+      "Std": 144.50262592277033,
+      "Min": 0.0,
+      "Max": 500.0,
+      "IQR": 250.99999999999997,
+      "Skewness": -0.0030325971667769947,
+      "Kurtosis": -1.203203050345322
+    }
+  },
+  "aqi_ci95": [
+    249.01561650563025,
+    253.20714834517736
+  ],
+  "ks": {
+    "PM2.5": {
+      "D": 0.006299031500797914,
+      "p": 0.46148024619039507
+    },
+    "PM10": {
+      "D": 0.0060447121087691125,
+      "p": 0.5148967952546375
+    },
+    "NO": {
+      "D": 0.006006296194908334,
+      "p": 0.5231928784622313
+    },
+    "NO2": {
+      "D": 0.008286704991331328,
+      "p": 0.1617972235827737
+    },
+    "NOx": {
+      "D": 0.011109006296194823,
+      "p": 0.02187313911022766
+    },
+    "NH3": {
+      "D": 0.0064911032028469595,
+      "p": 0.42310351821130876
+    },
+    "CO": {
+      "D": 0.00367478784560632,
+      "p": 0.9652934369345495
+    },
+    "SO2": {
+      "D": 0.007740213523131673,
+      "p": 0.2226959909196763
+    },
+    "O3": {
+      "D": 0.00708335614563374,
+      "p": 0.3171218970953018
+    },
+    "Benzene": {
+      "D": 0.008091157952367922,
+      "p": 0.18186151202580714
+    },
+    "Toluene": {
+      "D": 0.008944246737841055,
+      "p": 0.1069526961516194
+    },
+    "Xylene": {
+      "D": 0.005816862852450089,
+      "p": 0.564826010708966
+    },
+    "AQI": {
+      "D": 0.005053271283876226,
+      "p": 0.7374034727599086
+    }
+  },
+  "normality_p": {
+    "PM2.5": 0.0,
+    "PM10": 0.0,
+    "NO": 0.0,
+    "NO2": 0.0,
+    "NOx": 0.0,
+    "NH3": 0.0,
+    "CO": 0.0,
+    "SO2": 0.0,
+    "O3": 0.0,
+    "Benzene": 0.0,
+    "Toluene": 0.0,
+    "Xylene": 0.0,
+    "AQI": 0.0
+  },
+  "cor_tbl": {
+    "PM2.5": {
+      "Pearson r": 0.000654511174810068,
+      "p (Pearson)": 0.9295191215168124,
+      "Spearman rho": 0.0007117082131827748,
+      "p (Spearman)": 0.9233780766471572,
+      "Mutual info": 0.0
+    },
+    "PM10": {
+      "Pearson r": 0.0012451868764396545,
+      "p (Pearson)": 0.8663683979458661,
+      "Spearman rho": 0.0012231465868876796,
+      "p (Spearman)": 0.8687120733141667,
+      "Mutual info": 0.0022545543816416824
+    },
+    "NO": {
+      "Pearson r": 0.001923363231262574,
+      "p (Pearson)": 0.7949245014816386,
+      "Spearman rho": 0.001921195280480977,
+      "p (Spearman)": 0.7951505059690969,
+      "Mutual info": 0.0015759787079874243
+    },
+    "NO2": {
+      "Pearson r": 0.01112414400452201,
+      "p (Pearson)": 0.1327487671486578,
+      "Spearman rho": 0.011050313307039884,
+      "p (Spearman)": 0.13533987360929742,
+      "Mutual info": 0.0
+    },
+    "NOx": {
+      "Pearson r": -0.0026624568702398967,
+      "p (Pearson)": 0.7189952741229739,
+      "Spearman rho": -0.002543149109115182,
+      "p (Spearman)": 0.7310879170479843,
+      "Mutual info": 0.0
+    },
+    "NH3": {
+      "Pearson r": 0.008078954733479096,
+      "p (Pearson)": 0.27492180804911304,
+      "Spearman rho": 0.008070307632225897,
+      "p (Spearman)": 0.2754359042210245,
+      "Mutual info": 0.0
+    },
+    "CO": {
+      "Pearson r": 0.006046413764449055,
+      "p (Pearson)": 0.41386404023780393,
+      "Spearman rho": 0.006056669713546057,
+      "p (Spearman)": 0.41307248989190337,
+      "Mutual info": 0.007351818048082492
+    },
+    "SO2": {
+      "Pearson r": 0.00294942935038997,
+      "p (Pearson)": 0.6902002969977615,
+      "Spearman rho": 0.002915704448464503,
+      "p (Spearman)": 0.693562073289663,
+      "Mutual info": 0.0034759014711323033
+    },
+    "O3": {
+      "Pearson r": 0.0005906404730133987,
+      "p (Pearson)": 0.9363816405581077,
+      "Spearman rho": 0.0005861069458225878,
+      "p (Spearman)": 0.93686892625407,
+      "Mutual info": 0.0014290472342439742
+    },
+    "Benzene": {
+      "Pearson r": -0.001251082629527414,
+      "p (Pearson)": 0.8657416656096764,
+      "Spearman rho": -0.0012735992682477847,
+      "p (Spearman)": 0.863348874409597,
+      "Mutual info": 0.0
+    },
+    "Toluene": {
+      "Pearson r": 0.009427741656431178,
+      "p (Pearson)": 0.20263429621202178,
+      "Spearman rho": 0.009456337348757362,
+      "p (Spearman)": 0.2012681787481573,
+      "Mutual info": 0.0
+    },
+    "Xylene": {
+      "Pearson r": 0.010411550975294786,
+      "p (Pearson)": 0.15941469186721496,
+      "Spearman rho": 0.010399085714995185,
+      "p (Spearman)": 0.15991480693202725,
+      "Mutual info": 0.0
+    }
+  },
+  "alpha_bonf": 0.004166666666666667,
+  "n_sig_bonf": 0,
+  "n_sig_nominal": 0,
+  "r_detect": 0.020728479930725976,
+  "tests": [
+    {
+      "Test": "ANOVA: AQI across cities",
+      "Statistic": "F = 0.33",
+      "p-value": 0.854817464274423,
+      "Effect": "eta^2 = 0.00007",
+      "Kruskal-Wallis p": 0.8529651799672786
+    },
+    {
+      "Test": "ANOVA: AQI across years",
+      "Statistic": "F = 1.11",
+      "p-value": 0.34936376226155763,
+      "Effect": "eta^2 = 0.00055",
+      "Kruskal-Wallis p": 0.34953474281521046
+    },
+    {
+      "Test": "ANOVA: AQI across months",
+      "Statistic": "F = 0.73",
+      "p-value": 0.7084715676897374,
+      "Effect": "eta^2 = 0.00044",
+      "Kruskal-Wallis p": 0.7091147737622632
+    },
+    {
+      "Test": "ANOVA: AQI across seasons",
+      "Statistic": "F = 1.37",
+      "p-value": 0.24979750418705174,
+      "Effect": "eta^2 = 0.00023",
+      "Kruskal-Wallis p": 0.25091761966328335
+    },
+    {
+      "Test": "ANOVA: AQI across supplied AQI buckets",
+      "Statistic": "F = 4.33",
+      "p-value": 0.0006087149357920405,
+      "Effect": "eta^2 = 0.00119",
+      "Kruskal-Wallis p": 0.0006217612517700088
+    },
+    {
+      "Test": "Chi-square: AQI bucket vs city",
+      "Statistic": "chi2 = 14.6 (df=20)",
+      "p-value": 0.7982683120914795,
+      "Effect": "Cramer's V = 0.014",
+      "Kruskal-Wallis p": null
+    },
+    {
+      "Test": "Chi-square: AQI bucket vs band implied by AQI",
+      "Statistic": "chi2 = 41.9 (df=25)",
+      "p-value": 0.018440112014996783,
+      "Effect": "Cramer's V = 0.021",
+      "Kruskal-Wallis p": null
+    },
+    {
+      "Test": "Welch t-test: AQI weekday vs weekend",
+      "Statistic": "t = 0.16",
+      "p-value": 0.8736136494737441,
+      "Effect": "diff = 0.38",
+      "Kruskal-Wallis p": 0.8735821089095266
+    },
+    {
+      "Test": "Welch t-test: AQI, rows with PM2.5 > PM10 vs others",
+      "Statistic": "t = 0.67",
+      "p-value": 0.5033722721096383,
+      "Effect": "diff = 1.45",
+      "Kruskal-Wallis p": null
+    },
+    {
+      "Test": "Pearson: AQI vs previous-day AQI",
+      "Statistic": "r = -0.003",
+      "p-value": 0.6660171185850292,
+      "Effect": "-",
+      "Kruskal-Wallis p": null
+    }
+  ],
+  "model_results": {
+    "Baseline (mean)": {
+      "CV RMSE": 144.47549,
+      "CV RMSE std": 0.692453,
+      "CV R2": -0.000129,
+      "Train R2": 0.0,
+      "Train RMSE": 144.47387,
+      "Test MAE": 125.20805,
+      "Test MSE": 20908.738319,
+      "Test RMSE": 144.598542,
+      "Test R2": -4.9e-05
+    },
+    "Linear Regression": {
+      "CV RMSE": 144.592053,
+      "CV RMSE std": 0.757593,
+      "CV R2": -0.00174,
+      "Train R2": 0.001513,
+      "Train RMSE": 144.364521,
+      "Test MAE": 125.42286,
+      "Test MSE": 20992.346031,
+      "Test RMSE": 144.887356,
+      "Test R2": -0.004048
+    },
+    "Ridge": {
+      "CV RMSE": 144.474562,
+      "CV RMSE std": 0.698949,
+      "CV R2": -0.000116,
+      "Train R2": 0.000329,
+      "Train RMSE": 144.450101,
+      "Test MAE": 125.216563,
+      "Test MSE": 20911.967794,
+      "Test RMSE": 144.609709,
+      "Test R2": -0.000204
+    },
+    "Decision Tree": {
+      "CV RMSE": 144.706929,
+      "CV RMSE std": 0.746664,
+      "CV R2": -0.003335,
+      "Train R2": 0.004072,
+      "Train RMSE": 144.17943,
+      "Test MAE": 125.49104,
+      "Test MSE": 21026.217678,
+      "Test RMSE": 145.004199,
+      "Test R2": -0.005668
+    },
+    "Random Forest": {
+      "CV RMSE": 144.599032,
+      "CV RMSE std": 0.653375,
+      "CV R2": -0.001844,
+      "Train R2": 0.02142,
+      "Train RMSE": 142.918143,
+      "Test MAE": 125.236251,
+      "Test MSE": 20930.692492,
+      "Test RMSE": 144.674436,
+      "Test R2": -0.0011
+    },
+    "Gradient Boosting": {
+      "CV RMSE": 144.494619,
+      "CV RMSE std": 0.674227,
+      "CV R2": -0.000396,
+      "Train R2": 0.003347,
+      "Train RMSE": 144.231889,
+      "Test MAE": 125.23468,
+      "Test MSE": 20916.547071,
+      "Test RMSE": 144.625541,
+      "Test R2": -0.000423
+    },
+    "Random Forest (unpruned)": {
+      "CV RMSE": 146.155645,
+      "CV RMSE std": 0.57806,
+      "CV R2": -0.023541,
+      "Train R2": 0.857292,
+      "Train RMSE": 54.577433,
+      "Test MAE": 125.716661,
+      "Test MSE": 21244.246723,
+      "Test RMSE": 145.754062,
+      "Test R2": -0.016097
+    }
+  },
+  "best_params": {
+    "Ridge": {
+      "alpha": 100000
+    },
+    "Decision Tree": {
+      "min_samples_leaf": 50,
+      "max_depth": 3
+    },
+    "Random Forest": {
+      "min_samples_leaf": 50,
+      "max_features": 0.33,
+      "max_depth": 6
+    },
+    "Gradient Boosting": {
+      "min_samples_leaf": 50,
+      "max_leaf_nodes": 8,
+      "max_iter": 50,
+      "learning_rate": 0.01,
+      "l2_regularization": 10.0
+    }
+  },
+  "final_name": "Ridge",
+  "ablation": [
+    {
+      "Feature group": "Pollutants only (12)",
+      "n_features": 12,
+      "CV R2": -0.0049,
+      "CV RMSE": 144.81948
+    },
+    {
+      "Feature group": "PM2.5 + PM10 + NO2",
+      "n_features": 3,
+      "CV R2": -0.00302,
+      "CV RMSE": 144.6842
+    },
+    {
+      "Feature group": "City only",
+      "n_features": 1,
+      "CV R2": -0.00024,
+      "CV RMSE": 144.48368
+    },
+    {
+      "Feature group": "Calendar only (year, month, day, season)",
+      "n_features": 5,
+      "CV R2": -0.00213,
+      "CV RMSE": 144.62023
+    },
+    {
+      "Feature group": "Yesterday's AQI + 7-day mean + yesterday's PM2.5",
+      "n_features": 3,
+      "CV R2": -0.00363,
+      "CV RMSE": 144.72767
+    },
+    {
+      "Feature group": "All features (final set)",
+      "n_features": 22,
+      "CV R2": -0.00543,
+      "CV RMSE": 144.85729
+    },
+    {
+      "Feature group": "All features + lagged AQI",
+      "n_features": 25,
+      "CV R2": -0.00425,
+      "CV RMSE": 144.77207
+    }
+  ],
+  "final_test": {
+    "MAE": 125.21656333139622,
+    "MSE": 20911.967793855005,
+    "RMSE": 144.60970850484074,
+    "R2": -0.00020395392932481826
+  },
+  "resid": {
+    "mean": 0.9950084571171307,
+    "std": 144.60628531300173
+  },
+  "boot": {
+    "r2_ci": [
+      -0.0016813496216954936,
+      0.00010492839642098066
+    ],
+    "dmse_ci": [
+      -10.149462463704548,
+      4.085129923945348
+    ],
+    "dmse_mean": -3.0639427368889174
+  },
+  "cls": {
+    "best": "Logistic Regression",
+    "models": {
+      "Random guess (class frequencies)": {
+        "CV accuracy": 0.170682,
+        "Test accuracy": 0.159595,
+        "Test macro-F1": 0.159713,
+        "Train accuracy": 0.165138
+      },
+      "Majority class": {
+        "CV accuracy": 0.170887,
+        "Test accuracy": 0.170819,
+        "Test macro-F1": 0.048632,
+        "Train accuracy": 0.170887
+      },
+      "Logistic Regression": {
+        "CV accuracy": 0.16986,
+        "Test accuracy": 0.165891,
+        "Test macro-F1": 0.158611,
+        "Train accuracy": 0.191692
+      },
+      "Random Forest": {
+        "CV accuracy": 0.167876,
+        "Test accuracy": 0.162332,
+        "Test macro-F1": 0.159465,
+        "Train accuracy": 0.996441
+      },
+      "Gradient Boosting": {
+        "CV accuracy": 0.162675,
+        "Test accuracy": 0.161511,
+        "Test macro-F1": 0.157595,
+        "Train accuracy": 0.329455
+      }
+    },
+    "n_correct": 606,
+    "n_test": 3653,
+    "accuracy": 0.16589104845332603,
+    "macro_f1": 0.15861068246396648,
+    "binom_p": 0.5569153883249175,
+    "chance": 0.16666666666666666,
+    "cm": [
+      [
+        146,
+        114,
+        54,
+        81,
+        96,
+        128
+      ],
+      [
+        136,
+        107,
+        50,
+        81,
+        124,
+        122
+      ],
+      [
+        152,
+        95,
+        36,
+        80,
+        91,
+        135
+      ],
+      [
+        144,
+        101,
+        47,
+        74,
+        99,
+        138
+      ],
+      [
+        146,
+        98,
+        55,
+        69,
+        87,
+        143
+      ],
+      [
+        132,
+        123,
+        43,
+        76,
+        94,
+        156
+      ]
+    ],
+    "labels": [
+      "Good",
+      "Satisfactory",
+      "Moderate",
+      "Poor",
+      "Very Poor",
+      "Severe"
+    ],
+    "report": {
+      "Good": {
+        "precision": 0.1705607476635514,
+        "recall": 0.2358642972536349,
+        "f1-score": 0.19796610169491524,
+        "support": 619.0
+      },
+      "Satisfactory": {
+        "precision": 0.1677115987460815,
+        "recall": 0.17258064516129032,
+        "f1-score": 0.17011128775834658,
+        "support": 620.0
+      },
+      "Moderate": {
+        "precision": 0.12631578947368421,
+        "recall": 0.06112054329371817,
+        "f1-score": 0.08237986270022883,
+        "support": 589.0
+      },
+      "Poor": {
+        "precision": 0.16052060737527116,
+        "recall": 0.12271973466003316,
+        "f1-score": 0.13909774436090225,
+        "support": 603.0
+      },
+      "Very Poor": {
+        "precision": 0.14720812182741116,
+        "recall": 0.1454849498327759,
+        "f1-score": 0.14634146341463414,
+        "support": 598.0
+      },
+      "Severe": {
+        "precision": 0.1897810218978102,
+        "recall": 0.25,
+        "f1-score": 0.2157676348547718,
+        "support": 624.0
+      },
+      "macro avg": {
+        "precision": 0.16034964783063493,
+        "recall": 0.1646283617002421,
+        "f1-score": 0.15861068246396648,
+        "support": 3653.0
+      },
+      "weighted avg": {
+        "precision": 0.1607462454942849,
+        "recall": 0.16589104845332603,
+        "f1-score": 0.15947410172754312,
+        "support": 3653.0
+      }
+    },
+    "auc": 0.49834278143393934,
+    "auc_ci": [
+      0.4808001909818503,
+      0.5165174196112159
+    ],
+    "high_share": 0.4078839310156036
+  },
+  "perm": {
+    "score": -0.004940731202045671,
+    "null_mean": -0.005125215396520012,
+    "null_std": 0.0016326400880782182,
+    "p": 0.4634146341463415,
+    "n": 40
+  },
+  "robustness": [
+    {
+      "Validation design": "Random 80/20 hold-out (main result)",
+      "R2": -0.000204,
+      "RMSE": 144.609709
+    },
+    {
+      "Validation design": "5-fold CV on training set",
+      "R2": -0.000116,
+      "RMSE": 144.474562
+    },
+    {
+      "Validation design": "Chronological: train 2015-2022, test 2023-2024",
+      "R2": -0.001158,
+      "RMSE": 144.006598
+    },
+    {
+      "Validation design": "Unseen cities (leave-one-city-out)",
+      "R2": -0.000218,
+      "RMSE": 144.508016
+    }
+  ],
+  "time_baseline": {
+    "MAE": 125.13727390773892,
+    "MSE": 20741.852282002168,
+    "RMSE": 144.02031899007227,
+    "R2": -0.0013485627019396151
+  },
+  "importance": [
+    {
+      "feature": "nox_gap",
+      "importance": 0.00179,
+      "std": 0.00229
+    },
+    {
+      "feature": "btx_sum",
+      "importance": 0.0017,
+      "std": 0.00171
+    },
+    {
+      "feature": "pm_ratio",
+      "importance": 0.00151,
+      "std": 0.00193
+    },
+    {
+      "feature": "NH3",
+      "importance": 0.00108,
+      "std": 0.00226
+    },
+    {
+      "feature": "CO",
+      "importance": 0.00085,
+      "std": 0.00257
+    },
+    {
+      "feature": "Xylene",
+      "importance": 0.00081,
+      "std": 0.0003
+    },
+    {
+      "feature": "particulate_sum",
+      "importance": 0.00031,
+      "std": 0.00038
+    },
+    {
+      "feature": "season",
+      "importance": 0.00023,
+      "std": 0.00097
+    },
+    {
+      "feature": "year",
+      "importance": 0.0002,
+      "std": 0.00548
+    },
+    {
+      "feature": "NO2",
+      "importance": 0.0001,
+      "std": 0.00353
+    },
+    {
+      "feature": "PM10",
+      "importance": 7e-05,
+      "std": 9e-05
+    },
+    {
+      "feature": "PM2.5",
+      "importance": 6e-05,
+      "std": 0.00044
+    },
+    {
+      "feature": "day_of_week",
+      "importance": -0.00039,
+      "std": 0.00022
+    },
+    {
+      "feature": "Toluene",
+      "importance": -0.00044,
+      "std": 0.00261
+    },
+    {
+      "feature": "Benzene",
+      "importance": -0.00069,
+      "std": 0.00063
+    },
+    {
+      "feature": "O3",
+      "importance": -0.00158,
+      "std": 0.00138
+    },
+    {
+      "feature": "NOx",
+      "importance": -0.00176,
+      "std": 0.00107
+    },
+    {
+      "feature": "NO",
+      "importance": -0.00192,
+      "std": 0.00136
+    },
+    {
+      "feature": "month",
+      "importance": -0.00197,
+      "std": 0.00231
+    },
+    {
+      "feature": "day_of_year",
+      "importance": -0.00208,
+      "std": 0.0025
+    },
+    {
+      "feature": "City",
+      "importance": -0.00312,
+      "std": 0.00134
+    },
+    {
+      "feature": "SO2",
+      "importance": -0.00648,
+      "std": 0.00313
+    }
+  ],
+  "pc": {
+    "models": {
+      "Linear Regression": {
+        "Test MAE": 43.545563,
+        "Test MSE": 2991.574649,
+        "Test RMSE": 54.695289,
+        "Test R2": 0.698542
+      },
+      "Decision Tree": {
+        "Test MAE": 0.382315,
+        "Test MSE": 2.58888,
+        "Test RMSE": 1.609,
+        "Test R2": 0.999739
+      },
+      "Random Forest": {
+        "Test MAE": 0.226741,
+        "Test MSE": 0.83564,
+        "Test RMSE": 0.914134,
+        "Test R2": 0.999916
+      },
+      "Gradient Boosting": {
+        "Test MAE": 0.835172,
+        "Test MSE": 2.858222,
+        "Test RMSE": 1.690628,
+        "Test R2": 0.999712
+      }
+    },
+    "best": "Random Forest",
+    "imp": [
+      {
+        "feature": "PM2.5",
+        "importance": 117.006
+      },
+      {
+        "feature": "PM10",
+        "importance": 65.59
+      },
+      {
+        "feature": "particulate_sum",
+        "importance": 39.761
+      },
+      {
+        "feature": "O3",
+        "importance": 10.622
+      },
+      {
+        "feature": "CO",
+        "importance": 5.161
+      },
+      {
+        "feature": "NO2",
+        "importance": 2.008
+      }
+    ],
+    "imp_supplied": [
+      {
+        "feature": "nox_gap",
+        "importance": 0.0018,
+        "std": 0.0023
+      },
+      {
+        "feature": "btx_sum",
+        "importance": 0.0017,
+        "std": 0.0017
+      },
+      {
+        "feature": "pm_ratio",
+        "importance": 0.0015,
+        "std": 0.0019
+      },
+      {
+        "feature": "NH3",
+        "importance": 0.0011,
+        "std": 0.0023
+      },
+      {
+        "feature": "CO",
+        "importance": 0.0009,
+        "std": 0.0026
+      },
+      {
+        "feature": "Xylene",
+        "importance": 0.0008,
+        "std": 0.0003
+      }
+    ]
+  },
+  "model_file_mb": 0.0
+}

@@ -1,0 +1,5 @@
+Validation design,R2,RMSE
+Random 80/20 hold-out (main result),-0.0002,144.60971
+5-fold CV on training set,-0.00012,144.47456
+"Chronological: train 2015-2022, test 2023-2024",-0.00116,144.0066
+Unseen cities (leave-one-city-out),-0.00022,144.50802

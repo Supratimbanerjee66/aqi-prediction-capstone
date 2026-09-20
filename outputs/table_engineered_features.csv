@@ -1,0 +1,9 @@
+Feature,Definition,Rationale
+"year, month, day_of_week, day_of_year",Calendar parts of Datetime,"Trend, seasonality and weekly effects"
+season,Winter / Summer / Monsoon / Post-monsoon from month,Indian climatic seasons
+City (one-hot),5 cities,Location effect
+pm_ratio,PM2.5 / (PM10 + 1),Fine-particle fraction
+particulate_sum,PM2.5 + PM10,Total particulate load
+btx_sum,Benzene + Toluene + Xylene,Aromatic VOC load
+nox_gap,NOx - NO - NO2,Nitrogen-oxide consistency
+"aqi_lag1, aqi_roll7, pm25_lag1","Previous-day AQI, mean AQI of the previous 7 days, previous-day PM2.5 (per city)",Temporal memory (used in ablation only)
